@@ -1,0 +1,25 @@
+DXCC GIS Layers
+Copyright (c) 2026 YU4NEP (github.com/nmitools)
+
+The data in this repository is licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt the data for any purpose, including
+commercially, as long as you give appropriate credit, provide a link to
+the license, and indicate if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Suggested credit:
+  "DXCC GIS Layers by YU4NEP (github.com/nmitools/dxcc-gis-layers), CC BY 4.0"
+
+The layers are derived from third-party sources, which keep their own
+terms (see SOURCES.md):
+  - ARRL DXCC List (ARRL)
+  - AD1C Contest Country Files (MIT License)
+  - IV3TMM CQ and ITU zone boundaries
+  - ITU Radio Regulations (ITU)
+  - Natural Earth (public domain)
+
+DXCC(R) is a registered trademark of the American Radio Relay League (ARRL).
+This project is not affiliated with or endorsed by the ARRL.

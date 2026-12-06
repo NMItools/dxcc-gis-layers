@@ -1,0 +1,107 @@
+# DXCC GIS Layers
+
+Open GIS layers of the **ARRL DXCC entities**, **CQ zones**, **ITU zones** and **IARU regions**, ready to use in QGIS, ArcGIS, Google Earth, web maps or your own software.
+
+The polygons were not drawn by hand. They were generated from public sources (ARRL DXCC List, AD1C Contest Country Files, IV3TMM zone boundaries, ITU Radio Regulations and Natural Earth) with Python scripts, so every border can be traced back to its source. See [SOURCES.md](SOURCES.md).
+
+- **Release:** 2026.12 (ARRL DXCC List January 2026, AD1C CTY-3638)
+- **Coordinate system:** WGS 84 (EPSG:4326), longitude/latitude
+- **Base geometry:** Natural Earth 1:10 million (Admin 0 – Scale Ranks with Minor Islands)
+
+## Layers
+
+| Layer | Geometry | Features | Attributes |
+| --- | --- | --- | --- |
+| `map_dxcc` | polygons | 333 | `DXCC`, `prefix`, `name` |
+| `map_dxcc_points` | points | 7 | `DXCC`, `prefix`, `name` |
+| `map_cq` | polygons | 40 | `cq_zone` |
+| `map_itu` | polygons | 76 | `itu_zone` |
+| `map_iaru` | polygons | 3 | `iaru_reg` |
+
+`map_dxcc` and `map_dxcc_points` together contain all **340 current DXCC entities**, each exactly once.
+
+### Attributes
+
+| Attribute | Meaning |
+| --- | --- |
+| `DXCC` | DXCC entity number (the same as the ADIF `DXCC` field) |
+| `prefix` | main prefix of the entity, unique for each entity (e.g. `YU`, `VK9M`, `4U1I`) |
+| `name` | entity name as written in the ARRL DXCC List |
+| `cq_zone` | CQ (WAZ) zone, 1–40 |
+| `itu_zone` | ITU zone, 1–90 (only zones that contain land) |
+| `iaru_reg` | IARU region, 1–3 |
+
+Attribute names are 10 characters or shorter, so they are the same in every format, Shapefile included.
+
+### Entities without a polygon
+
+Seven entities have no usable polygon and are in `map_dxcc_points` instead:
+
+| Prefix | Entity | Reason |
+| --- | --- | --- |
+| 1A | Sovereign Military Order of Malta | a building in Rome |
+| 4U1I | ITU HQ | a building in Geneva |
+| 4U1U | United Nations HQ | a building in New York |
+| BV9P | Pratas I. | not in Natural Earth 1:10m |
+| KP5 | Desecheo I. | not in Natural Earth 1:10m |
+| OJ0 | Market Reef | not in Natural Earth 1:10m |
+| VK9M | Mellish Reef | not in Natural Earth 1:10m |
+
+Point coordinates are taken from AD1C cty (the entity location used by logging software).
+
+### How the polygons were made
+
+- An entity that is a whole country or territory uses the Natural Earth polygon.
+- Where an entity is only part of a country (Asiatic and European Russia, Crete, the Dodecanese, Mount Athos), the polygons were cut along Natural Earth admin-1 boundaries.
+- **Republic of Kosovo (Z6)** is a separate polygon, as in the ARRL DXCC List.
+- CQ and ITU zones follow national borders where the ARRL list puts the whole entity in one zone. Entities that span several zones were cut along the IV3TMM zone lines.
+- IARU regions are assigned per entity, following the regions defined in Article 5 of the ITU Radio Regulations.
+
+Zones cover land only. The sea areas of the zones and regions are not included.
+
+## Files
+
+| Folder | Format | Contents |
+| --- | --- | --- |
+| `gpkg/` | GeoPackage | `dxcc_layers.gpkg`, all five layers in one file |
+| `geojson/` | GeoJSON (RFC 7946) | one file per layer |
+| `kml/` | KML | one file per layer, for Google Earth |
+| `shp/` | Shapefile (zip) | one zip per layer (`.shp`, `.shx`, `.dbf`, `.prj`, `.cpg`, UTF-8) |
+
+`RELEASE.json` lists the source versions, feature counts and file sizes of this release.
+
+## Example
+
+QGIS: drag `gpkg/dxcc_layers.gpkg` into the Layers panel and pick the layers.
+
+Python (GeoPandas), the DXCC entity for a point:
+
+```python
+import geopandas as gpd
+from shapely.geometry import Point
+
+dxcc = gpd.read_file("gpkg/dxcc_layers.gpkg", layer="map_dxcc")
+hit = dxcc[dxcc.contains(Point(21.90, 43.32))]   # lon, lat
+print(hit[["DXCC", "prefix", "name"]])           # 296  YU  Serbia
+```
+
+## Limitations
+
+- Resolution is 1:10 million. Very small islands and reefs may be missing or simplified, and borders are generalized.
+- Zone boundaries at sea are not part of these layers.
+- These layers are a cartographic aid. For award purposes the official ARRL DXCC List and CQ/ITU rules always prevail.
+
+## License
+
+Data in this repository: [CC BY 4.0](LICENSE). Please credit
+"DXCC GIS Layers by YU4NEP (github.com/nmitools/dxcc-gis-layers)" and the original sources listed in [SOURCES.md](SOURCES.md).
+
+DXCC® is a registered trademark of the American Radio Relay League (ARRL). This project is not affiliated with or endorsed by the ARRL.
+
+## Author
+
+YU4NEP, Radio Club YU1DGH "Nikola Tesla", Niš, Serbia. These layers were first made for the club's DXCC wall map.
+
+Corrections and suggestions are welcome as GitHub issues.
+
+73!

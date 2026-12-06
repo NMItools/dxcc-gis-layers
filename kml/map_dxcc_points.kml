@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="map_dxcc_points" id="map_dxcc_points">
+	<SimpleField name="DXCC" type="int"></SimpleField>
+	<SimpleField name="prefix" type="string"></SimpleField>
+</Schema>
+<Folder><name>map_dxcc_points</name>
+  <Placemark id="map_dxcc_points.1">
+	<name>Desecheo I.</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_points">
+		<SimpleData name="DXCC">43</SimpleData>
+		<SimpleData name="prefix">KP5</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-67.88,18.08</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_points.2">
+	<name>ITU HQ</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_points">
+		<SimpleData name="DXCC">117</SimpleData>
+		<SimpleData name="prefix">4U1I</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>6.05,46.17</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_points.3">
+	<name>Market Reef</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_points">
+		<SimpleData name="DXCC">167</SimpleData>
+		<SimpleData name="prefix">OJ0</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>19,60</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_points.4">
+	<name>Mellish Reef</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_points">
+		<SimpleData name="DXCC">171</SimpleData>
+		<SimpleData name="prefix">VK9M</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>155.85,-17.4</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_points.5">
+	<name>Sovereign Military Order of Malta</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_points">
+		<SimpleData name="DXCC">246</SimpleData>
+		<SimpleData name="prefix">1A</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>12.43,41.9</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_points.6">
+	<name>United Nations HQ</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_points">
+		<SimpleData name="DXCC">289</SimpleData>
+		<SimpleData name="prefix">4U1U</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-73.97,40.75</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_points.7">
+	<name>Pratas I.</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_points">
+		<SimpleData name="DXCC">505</SimpleData>
+		<SimpleData name="prefix">BV9P</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>116.7,20.7</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

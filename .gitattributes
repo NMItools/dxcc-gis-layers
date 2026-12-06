@@ -1,0 +1,6 @@
+# generisani podaci – bez konverzije krajeva redova
+*.geojson -text
+*.kml -text
+*.gpkg binary
+*.zip binary
+RELEASE.json -text
