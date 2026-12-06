@@ -1,0 +1,24 @@
+{
+"type": "FeatureCollection",
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{"type":"Feature","properties":{"DXCC":2,"prefix":"","name":"Abu Ail Is.","arrl_pfx":"","cont":"AS","cq":"21","itu":"39","valid_to":"1991-03-30"},"geometry":{"type":"Point","coordinates":[42.815,14.078]}},
+{"type":"Feature","properties":{"DXCC":23,"prefix":"","name":"Blenheim Reef","arrl_pfx":"","cont":"AF","cq":"39","itu":"41","valid_from":"1967-05-04","valid_to":"1975-06-30"},"geometry":{"type":"Point","coordinates":[72.47,-5.2]}},
+{"type":"Feature","properties":{"DXCC":28,"prefix":"KZ5","name":"Canal Zone","arrl_pfx":"KZ5","cont":"NA","cq":"7","itu":"11","valid_to":"1979-09-30"},"geometry":{"type":"Point","coordinates":[-79.68,9.08]}},
+{"type":"Feature","properties":{"DXCC":44,"prefix":"VQ9","name":"Desroches","arrl_pfx":"VQ9","cont":"AF","cq":"39","itu":"53","valid_to":"1976-06-28"},"geometry":{"type":"Point","coordinates":[53.65,-5.69]}},
+{"type":"Feature","properties":{"DXCC":68,"prefix":"8Z5","name":"Kuwait/Saudi Arabia Neutral Zone","arrl_pfx":"8Z5,9K3","cont":"AS","cq":"21","itu":"39","valid_to":"1969-12-14"},"geometry":{"type":"Point","coordinates":[48.05,28.55]}},
+{"type":"Feature","properties":{"DXCC":93,"prefix":"","name":"Geyser Reef","arrl_pfx":"","cont":"AF","cq":"39","itu":"53","valid_from":"1967-05-04","valid_to":"1978-02-28"},"geometry":{"type":"Point","coordinates":[46.43,-12.37]}},
+{"type":"Feature","properties":{"DXCC":113,"prefix":"EA9","name":"Ifni","arrl_pfx":"EA9","cont":"AF","cq":"33","itu":"37","valid_to":"1969-05-13"},"geometry":{"type":"Point","coordinates":[-10.17,29.38]}},
+{"type":"Feature","properties":{"DXCC":127,"prefix":"VS9K","name":"Kamaran Is.","arrl_pfx":"VS9K","cont":"AS","cq":"21","itu":"39","valid_to":"1982-03-10"},"geometry":{"type":"Point","coordinates":[42.58,15.35]}},
+{"type":"Feature","properties":{"DXCC":139,"prefix":"VS9H","name":"Kuria Muria I.","arrl_pfx":"VS9H","cont":"AS","cq":"21","itu":"39","valid_to":"1967-11-29"},"geometry":{"type":"Point","coordinates":[56.0,17.5]}},
+{"type":"Feature","properties":{"DXCC":151,"prefix":"R1/M","name":"Malyj Vysotskij I.","arrl_pfx":"R1/M","cont":"EU","cq":"16","itu":"29","valid_to":"2012-02-17"},"geometry":{"type":"Point","coordinates":[28.57,60.63]}},
+{"type":"Feature","properties":{"DXCC":178,"prefix":"1M","name":"Minerva Reef","arrl_pfx":"1M","cont":"OC","cq":"32","itu":"62","valid_to":"1972-07-15"},"geometry":{"type":"Point","coordinates":[-178.9,-23.63]}},
+{"type":"Feature","properties":{"DXCC":194,"prefix":"7J1","name":"Okino Tori-shima","arrl_pfx":"7J1","cont":"AS","cq":"27","itu":"45","valid_from":"1976-05-30","valid_to":"1980-11-30"},"geometry":{"type":"Point","coordinates":[136.08,20.42]}},
+{"type":"Feature","properties":{"DXCC":226,"prefix":"8Z4","name":"Saudi Arabia/Iraq Neutral Zone","arrl_pfx":"8Z4","cont":"AS","cq":"21","itu":"39","valid_to":"1981-12-25"},"geometry":{"type":"Point","coordinates":[45.55,28.98]}},
+{"type":"Feature","properties":{"DXCC":228,"prefix":"HK0","name":"Serrana Bank & Roncador Cay","arrl_pfx":"HK0,KP3,KS4","cont":"NA","cq":"7","itu":"11","valid_to":"1981-09-16"},"geometry":{"type":"Point","coordinates":[-80.27,14.32]}},
+{"type":"Feature","properties":{"DXCC":261,"prefix":"KS4","name":"Swan Is.","arrl_pfx":"KS4","cont":"NA","cq":"7","itu":"11","valid_to":"1972-08-31"},"geometry":{"type":"Point","coordinates":[-83.93,17.4]}},
+{"type":"Feature","properties":{"DXCC":264,"prefix":"CN2","name":"Tangier","arrl_pfx":"CN2","cont":"AF","cq":"33","itu":"37","valid_to":"1960-06-30"},"geometry":{"type":"Point","coordinates":[-5.8,35.77]}},
+{"type":"Feature","properties":{"DXCC":488,"prefix":"ZS9","name":"Walvis Bay","arrl_pfx":"ZS9","cont":"AF","cq":"38","itu":"57","valid_from":"1977-09-01","valid_to":"1994-02-28"},"geometry":{"type":"Point","coordinates":[14.51,-22.96]}},
+{"type":"Feature","properties":{"DXCC":493,"prefix":"ZS0","name":"Penguin Is.","arrl_pfx":"ZS0,1","cont":"AF","cq":"38","itu":"57","valid_to":"1994-02-28"},"geometry":{"type":"Point","coordinates":[15.08,-26.65]}}
+]
+}

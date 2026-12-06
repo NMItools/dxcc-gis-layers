@@ -4,7 +4,7 @@ Open GIS layers of the **ARRL DXCC entities**, **CQ zones**, **ITU zones** and *
 
 The polygons were not drawn by hand. They were generated from public sources (ARRL DXCC List, AD1C Contest Country Files, IV3TMM zone boundaries, ITU Radio Regulations and Natural Earth) with Python scripts, so every border can be traced back to its source. See [SOURCES.md](SOURCES.md).
 
-- **Release:** 2026.12.1 (ARRL DXCC List January 2026, AD1C CTY-3638)
+- **Release:** 2026.12.2 (ARRL DXCC List January 2026, AD1C CTY-3638)
 - **Coordinate system:** WGS 84 (EPSG:4326), longitude/latitude
 - **Base geometry:** Natural Earth 1:10 million (Admin 0 – Scale Ranks with Minor Islands)
 
@@ -12,13 +12,16 @@ The polygons were not drawn by hand. They were generated from public sources (AR
 
 | Layer | Geometry | Features | Attributes |
 | --- | --- | --- | --- |
-| `map_dxcc` | polygons | 333 | `DXCC`, `prefix`, `name`, `arrl_pfx` |
-| `map_dxcc_points` | points | 7 | `DXCC`, `prefix`, `name`, `arrl_pfx` |
+| `map_dxcc` | polygons | 333 | `DXCC`, `prefix`, `name`, `arrl_pfx`, `cont`, `cq`, `itu` |
+| `map_dxcc_points` | points | 7 | same as `map_dxcc` |
+| `map_dxcc_deleted` | polygons | 44 | same, plus `valid_from`, `valid_to`, `approx` |
+| `map_dxcc_deleted_points` | points | 18 | same, plus `valid_from`, `valid_to` |
 | `map_cq` | polygons | 40 | `cq_zone` |
 | `map_itu` | polygons | 76 | `itu_zone` |
 | `map_iaru` | polygons | 3 | `iaru_reg` |
 
 `map_dxcc` and `map_dxcc_points` together contain all **340 current DXCC entities**, each exactly once.
+`map_dxcc_deleted` and `map_dxcc_deleted_points` together contain all **62 deleted entities**, each exactly once.
 
 ### Attributes
 
@@ -28,6 +31,11 @@ The polygons were not drawn by hand. They were generated from public sources (AR
 | `prefix` | main prefix of the entity, unique for each entity (e.g. `YU`, `VK9M`, `4U1I`) |
 | `name` | entity name as written in the ARRL DXCC List |
 | `arrl_pfx` | prefix as written in the ARRL DXCC List (e.g. `VA-VG,VO,VY`, `VK9`, `4U_ITU`); not unique, several entities can share it |
+| `cont` | continent(s) of the entity from the ARRL list (`EU`, `AS`, ... or `EU,AS`) |
+| `cq` | CQ zone(s) of the entity from the ARRL list, comma separated (e.g. `1,2,3,4,5`) |
+| `itu` | ITU zone(s) of the entity from the ARRL list, comma separated (e.g. `2,3,4,5,9,75`) |
+| `valid_from`, `valid_to` | deleted entities: contacts made in this period count for the entity (`YYYY-MM-DD`; empty `valid_from` = no start date in the ARRL list) |
+| `approx` | deleted entities: `Y` where today's boundaries only roughly follow the historical ones |
 | `cq_zone` | CQ (WAZ) zone, 1–40 |
 | `itu_zone` | ITU zone, 1–90 (only zones that contain land) |
 | `iaru_reg` | IARU region, 1–3 |
@@ -50,6 +58,24 @@ Seven entities have no usable polygon and are in `map_dxcc_points` instead:
 
 Point coordinates are taken from AD1C cty (the entity location used by logging software).
 
+### Deleted entities
+
+Historical borders are not available as open data, so the deleted entities are put together from today's units:
+
+- current DXCC polygons, e.g. Czechoslovakia = Czech Republic + Slovak Republic, French West Africa = eight
+  current entities, Bonaire, Curacao = Bonaire + Curacao;
+- Natural Earth admin-1 regions, e.g. Saar = Saarland, Sikkim, Goa, Okinawa, Zanzibar, Java, Sumatra, Malaya.
+
+Where the old border does not follow a present-day boundary, the polygon is an approximation and `approx` is `Y`:
+German Democratic Republic (includes all of Berlin), the two Yemens, Papua Territory and Territory of New Guinea,
+Manchuria, Tibet, Karelo-Finnish Republic, Trieste, French India, Celebe & Molucca Is.
+
+Reefs, small islands, enclaves and neutral zones (e.g. Blenheim Reef, Minerva Reef, Tangier, Ifni, Walvis Bay,
+the two Neutral Zones) are points in `map_dxcc_deleted_points`. The point marks the place; it is not a boundary.
+
+Use `valid_from` / `valid_to` to pick the right entity for a QSO date, e.g. a 1980 QSO from Y2 counts for
+the German Democratic Republic, a 1970 QSO from DL for Germany (DA-DM).
+
 ### How the polygons were made
 
 - An entity that is a whole country or territory uses the Natural Earth polygon.
@@ -63,7 +89,7 @@ Zones cover land only. The sea areas of the zones and regions are not included.
 
 | Folder | Format | Contents |
 | --- | --- | --- |
-| `gpkg/` | GeoPackage | `dxcc_layers.gpkg`, all five layers in one file |
+| `gpkg/` | GeoPackage | `dxcc_layers.gpkg`, all seven layers in one file |
 | `geojson/` | GeoJSON (RFC 7946) | one file per layer |
 | `kml/` | KML | one file per layer, for Google Earth |
 | `shp/` | Shapefile (zip) | one zip per layer (`.shp`, `.shx`, `.dbf`, `.prj`, `.cpg`, UTF-8) |

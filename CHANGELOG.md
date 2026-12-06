@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.2
+
+- New layers with the 62 **deleted DXCC entities**: `map_dxcc_deleted` (44 polygons) and
+  `map_dxcc_deleted_points` (18 points), with `valid_from` / `valid_to` dates from the ARRL list.
+- New attributes `cont`, `cq` and `itu` in `map_dxcc` and `map_dxcc_points`: continent, CQ zones and ITU zones
+  of each entity as listed by the ARRL, written out in full (`2,3,4,5,9,75`).
+
 ## 2026.12.1
 
 - New attribute `arrl_pfx` in `map_dxcc` and `map_dxcc_points`: the prefix exactly as written in the ARRL DXCC List.

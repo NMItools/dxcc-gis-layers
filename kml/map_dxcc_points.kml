@@ -5,6 +5,9 @@
 	<SimpleField name="DXCC" type="int"></SimpleField>
 	<SimpleField name="prefix" type="string"></SimpleField>
 	<SimpleField name="arrl_pfx" type="string"></SimpleField>
+	<SimpleField name="cont" type="string"></SimpleField>
+	<SimpleField name="cq" type="string"></SimpleField>
+	<SimpleField name="itu" type="string"></SimpleField>
 </Schema>
 <Folder><name>map_dxcc_points</name>
   <Placemark id="map_dxcc_points.1">
@@ -13,6 +16,9 @@
 		<SimpleData name="DXCC">43</SimpleData>
 		<SimpleData name="prefix">KP5</SimpleData>
 		<SimpleData name="arrl_pfx">KP5</SimpleData>
+		<SimpleData name="cont">NA</SimpleData>
+		<SimpleData name="cq">8</SimpleData>
+		<SimpleData name="itu">11</SimpleData>
 	</SchemaData></ExtendedData>
       <Point><coordinates>-67.88,18.08</coordinates></Point>
   </Placemark>
@@ -22,6 +28,9 @@
 		<SimpleData name="DXCC">117</SimpleData>
 		<SimpleData name="prefix">4U1I</SimpleData>
 		<SimpleData name="arrl_pfx">4U_ITU</SimpleData>
+		<SimpleData name="cont">EU</SimpleData>
+		<SimpleData name="cq">14</SimpleData>
+		<SimpleData name="itu">28</SimpleData>
 	</SchemaData></ExtendedData>
       <Point><coordinates>6.05,46.17</coordinates></Point>
   </Placemark>
@@ -31,6 +40,9 @@
 		<SimpleData name="DXCC">167</SimpleData>
 		<SimpleData name="prefix">OJ0</SimpleData>
 		<SimpleData name="arrl_pfx">OJ0</SimpleData>
+		<SimpleData name="cont">EU</SimpleData>
+		<SimpleData name="cq">15</SimpleData>
+		<SimpleData name="itu">18</SimpleData>
 	</SchemaData></ExtendedData>
       <Point><coordinates>19,60</coordinates></Point>
   </Placemark>
@@ -40,6 +52,9 @@
 		<SimpleData name="DXCC">171</SimpleData>
 		<SimpleData name="prefix">VK9M</SimpleData>
 		<SimpleData name="arrl_pfx">VK9</SimpleData>
+		<SimpleData name="cont">OC</SimpleData>
+		<SimpleData name="cq">30</SimpleData>
+		<SimpleData name="itu">56</SimpleData>
 	</SchemaData></ExtendedData>
       <Point><coordinates>155.85,-17.4</coordinates></Point>
   </Placemark>
@@ -49,6 +64,9 @@
 		<SimpleData name="DXCC">246</SimpleData>
 		<SimpleData name="prefix">1A</SimpleData>
 		<SimpleData name="arrl_pfx">1A</SimpleData>
+		<SimpleData name="cont">EU</SimpleData>
+		<SimpleData name="cq">15</SimpleData>
+		<SimpleData name="itu">28</SimpleData>
 	</SchemaData></ExtendedData>
       <Point><coordinates>12.43,41.9</coordinates></Point>
   </Placemark>
@@ -58,6 +76,9 @@
 		<SimpleData name="DXCC">289</SimpleData>
 		<SimpleData name="prefix">4U1U</SimpleData>
 		<SimpleData name="arrl_pfx">4U_UN</SimpleData>
+		<SimpleData name="cont">NA</SimpleData>
+		<SimpleData name="cq">5</SimpleData>
+		<SimpleData name="itu">8</SimpleData>
 	</SchemaData></ExtendedData>
       <Point><coordinates>-73.97,40.75</coordinates></Point>
   </Placemark>
@@ -67,6 +88,9 @@
 		<SimpleData name="DXCC">505</SimpleData>
 		<SimpleData name="prefix">BV9P</SimpleData>
 		<SimpleData name="arrl_pfx">BV9P</SimpleData>
+		<SimpleData name="cont">AS</SimpleData>
+		<SimpleData name="cq">24</SimpleData>
+		<SimpleData name="itu">44</SimpleData>
 	</SchemaData></ExtendedData>
       <Point><coordinates>116.7,20.7</coordinates></Point>
   </Placemark>

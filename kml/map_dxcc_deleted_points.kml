@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="map_dxcc_deleted_points" id="map_dxcc_deleted_points">
+	<SimpleField name="DXCC" type="int"></SimpleField>
+	<SimpleField name="prefix" type="string"></SimpleField>
+	<SimpleField name="arrl_pfx" type="string"></SimpleField>
+	<SimpleField name="cont" type="string"></SimpleField>
+	<SimpleField name="cq" type="string"></SimpleField>
+	<SimpleField name="itu" type="string"></SimpleField>
+	<SimpleField name="valid_from" type="string"></SimpleField>
+	<SimpleField name="valid_to" type="string"></SimpleField>
+</Schema>
+<Folder><name>map_dxcc_deleted_points</name>
+  <Placemark id="map_dxcc_deleted_points.1">
+	<name>Abu Ail Is.</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_deleted_points">
+		<SimpleData name="DXCC">2</SimpleData>
+		<SimpleData name="prefix"></SimpleData>
+		<SimpleData name="arrl_pfx"></SimpleData>
+		<SimpleData name="cont">AS</SimpleData>
+		<SimpleData name="cq">21</SimpleData>
+		<SimpleData name="itu">39</SimpleData>
+		<SimpleData name="valid_to">1991-03-30</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>42.815,14.078</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_deleted_points.2">
+	<name>Blenheim Reef</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_deleted_points">
+		<SimpleData name="DXCC">23</SimpleData>
+		<SimpleData name="prefix"></SimpleData>
+		<SimpleData name="arrl_pfx"></SimpleData>
+		<SimpleData name="cont">AF</SimpleData>
+		<SimpleData name="cq">39</SimpleData>
+		<SimpleData name="itu">41</SimpleData>
+		<SimpleData name="valid_from">1967-05-04</SimpleData>
+		<SimpleData name="valid_to">1975-06-30</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>72.47,-5.2</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_deleted_points.3">
+	<name>Canal Zone</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_deleted_points">
+		<SimpleData name="DXCC">28</SimpleData>
+		<SimpleData name="prefix">KZ5</SimpleData>
+		<SimpleData name="arrl_pfx">KZ5</SimpleData>
+		<SimpleData name="cont">NA</SimpleData>
+		<SimpleData name="cq">7</SimpleData>
+		<SimpleData name="itu">11</SimpleData>
+		<SimpleData name="valid_to">1979-09-30</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-79.68,9.08</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_deleted_points.4">
+	<name>Desroches</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_deleted_points">
+		<SimpleData name="DXCC">44</SimpleData>
+		<SimpleData name="prefix">VQ9</SimpleData>
+		<SimpleData name="arrl_pfx">VQ9</SimpleData>
+		<SimpleData name="cont">AF</SimpleData>
+		<SimpleData name="cq">39</SimpleData>
+		<SimpleData name="itu">53</SimpleData>
+		<SimpleData name="valid_to">1976-06-28</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>53.65,-5.69</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_deleted_points.5">
+	<name>Kuwait/Saudi Arabia Neutral Zone</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_deleted_points">
+		<SimpleData name="DXCC">68</SimpleData>
+		<SimpleData name="prefix">8Z5</SimpleData>
+		<SimpleData name="arrl_pfx">8Z5,9K3</SimpleData>
+		<SimpleData name="cont">AS</SimpleData>
+		<SimpleData name="cq">21</SimpleData>
+		<SimpleData name="itu">39</SimpleData>
+		<SimpleData name="valid_to">1969-12-14</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>48.05,28.55</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_deleted_points.6">
+	<name>Geyser Reef</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_deleted_points">
+		<SimpleData name="DXCC">93</SimpleData>
+		<SimpleData name="prefix"></SimpleData>
+		<SimpleData name="arrl_pfx"></SimpleData>
+		<SimpleData name="cont">AF</SimpleData>
+		<SimpleData name="cq">39</SimpleData>
+		<SimpleData name="itu">53</SimpleData>
+		<SimpleData name="valid_from">1967-05-04</SimpleData>
+		<SimpleData name="valid_to">1978-02-28</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>46.43,-12.37</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_deleted_points.7">
+	<name>Ifni</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_deleted_points">
+		<SimpleData name="DXCC">113</SimpleData>
+		<SimpleData name="prefix">EA9</SimpleData>
+		<SimpleData name="arrl_pfx">EA9</SimpleData>
+		<SimpleData name="cont">AF</SimpleData>
+		<SimpleData name="cq">33</SimpleData>
+		<SimpleData name="itu">37</SimpleData>
+		<SimpleData name="valid_to">1969-05-13</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-10.17,29.38</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_deleted_points.8">
+	<name>Kamaran Is.</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_deleted_points">
+		<SimpleData name="DXCC">127</SimpleData>
+		<SimpleData name="prefix">VS9K</SimpleData>
+		<SimpleData name="arrl_pfx">VS9K</SimpleData>
+		<SimpleData name="cont">AS</SimpleData>
+		<SimpleData name="cq">21</SimpleData>
+		<SimpleData name="itu">39</SimpleData>
+		<SimpleData name="valid_to">1982-03-10</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>42.58,15.35</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_deleted_points.9">
+	<name>Kuria Muria I.</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_deleted_points">
+		<SimpleData name="DXCC">139</SimpleData>
+		<SimpleData name="prefix">VS9H</SimpleData>
+		<SimpleData name="arrl_pfx">VS9H</SimpleData>
+		<SimpleData name="cont">AS</SimpleData>
+		<SimpleData name="cq">21</SimpleData>
+		<SimpleData name="itu">39</SimpleData>
+		<SimpleData name="valid_to">1967-11-29</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>56.0,17.5</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_deleted_points.10">
+	<name>Malyj Vysotskij I.</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_deleted_points">
+		<SimpleData name="DXCC">151</SimpleData>
+		<SimpleData name="prefix">R1/M</SimpleData>
+		<SimpleData name="arrl_pfx">R1/M</SimpleData>
+		<SimpleData name="cont">EU</SimpleData>
+		<SimpleData name="cq">16</SimpleData>
+		<SimpleData name="itu">29</SimpleData>
+		<SimpleData name="valid_to">2012-02-17</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>28.57,60.63</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_deleted_points.11">
+	<name>Minerva Reef</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_deleted_points">
+		<SimpleData name="DXCC">178</SimpleData>
+		<SimpleData name="prefix">1M</SimpleData>
+		<SimpleData name="arrl_pfx">1M</SimpleData>
+		<SimpleData name="cont">OC</SimpleData>
+		<SimpleData name="cq">32</SimpleData>
+		<SimpleData name="itu">62</SimpleData>
+		<SimpleData name="valid_to">1972-07-15</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-178.9,-23.63</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_deleted_points.12">
+	<name>Okino Tori-shima</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_deleted_points">
+		<SimpleData name="DXCC">194</SimpleData>
+		<SimpleData name="prefix">7J1</SimpleData>
+		<SimpleData name="arrl_pfx">7J1</SimpleData>
+		<SimpleData name="cont">AS</SimpleData>
+		<SimpleData name="cq">27</SimpleData>
+		<SimpleData name="itu">45</SimpleData>
+		<SimpleData name="valid_from">1976-05-30</SimpleData>
+		<SimpleData name="valid_to">1980-11-30</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>136.08,20.42</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_deleted_points.13">
+	<name>Saudi Arabia/Iraq Neutral Zone</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_deleted_points">
+		<SimpleData name="DXCC">226</SimpleData>
+		<SimpleData name="prefix">8Z4</SimpleData>
+		<SimpleData name="arrl_pfx">8Z4</SimpleData>
+		<SimpleData name="cont">AS</SimpleData>
+		<SimpleData name="cq">21</SimpleData>
+		<SimpleData name="itu">39</SimpleData>
+		<SimpleData name="valid_to">1981-12-25</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>45.55,28.98</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_deleted_points.14">
+	<name>Serrana Bank &amp; Roncador Cay</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_deleted_points">
+		<SimpleData name="DXCC">228</SimpleData>
+		<SimpleData name="prefix">HK0</SimpleData>
+		<SimpleData name="arrl_pfx">HK0,KP3,KS4</SimpleData>
+		<SimpleData name="cont">NA</SimpleData>
+		<SimpleData name="cq">7</SimpleData>
+		<SimpleData name="itu">11</SimpleData>
+		<SimpleData name="valid_to">1981-09-16</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-80.27,14.32</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_deleted_points.15">
+	<name>Swan Is.</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_deleted_points">
+		<SimpleData name="DXCC">261</SimpleData>
+		<SimpleData name="prefix">KS4</SimpleData>
+		<SimpleData name="arrl_pfx">KS4</SimpleData>
+		<SimpleData name="cont">NA</SimpleData>
+		<SimpleData name="cq">7</SimpleData>
+		<SimpleData name="itu">11</SimpleData>
+		<SimpleData name="valid_to">1972-08-31</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-83.93,17.4</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_deleted_points.16">
+	<name>Tangier</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_deleted_points">
+		<SimpleData name="DXCC">264</SimpleData>
+		<SimpleData name="prefix">CN2</SimpleData>
+		<SimpleData name="arrl_pfx">CN2</SimpleData>
+		<SimpleData name="cont">AF</SimpleData>
+		<SimpleData name="cq">33</SimpleData>
+		<SimpleData name="itu">37</SimpleData>
+		<SimpleData name="valid_to">1960-06-30</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>-5.8,35.77</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_deleted_points.17">
+	<name>Walvis Bay</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_deleted_points">
+		<SimpleData name="DXCC">488</SimpleData>
+		<SimpleData name="prefix">ZS9</SimpleData>
+		<SimpleData name="arrl_pfx">ZS9</SimpleData>
+		<SimpleData name="cont">AF</SimpleData>
+		<SimpleData name="cq">38</SimpleData>
+		<SimpleData name="itu">57</SimpleData>
+		<SimpleData name="valid_from">1977-09-01</SimpleData>
+		<SimpleData name="valid_to">1994-02-28</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>14.51,-22.96</coordinates></Point>
+  </Placemark>
+  <Placemark id="map_dxcc_deleted_points.18">
+	<name>Penguin Is.</name>
+	<ExtendedData><SchemaData schemaUrl="#map_dxcc_deleted_points">
+		<SimpleData name="DXCC">493</SimpleData>
+		<SimpleData name="prefix">ZS0</SimpleData>
+		<SimpleData name="arrl_pfx">ZS0,1</SimpleData>
+		<SimpleData name="cont">AF</SimpleData>
+		<SimpleData name="cq">38</SimpleData>
+		<SimpleData name="itu">57</SimpleData>
+		<SimpleData name="valid_to">1994-02-28</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>15.08,-26.65</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>
