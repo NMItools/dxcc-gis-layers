@@ -72,6 +72,8 @@ Zones cover land only. The sea areas of the zones and regions are not included.
 
 ## Example
 
+Typical use: find the DXCC entity, CQ zone or ITU zone for a station location, for example in a logger, a contest analysis tool or a map of your QSOs.
+
 QGIS: drag `gpkg/dxcc_layers.gpkg` into the Layers panel and pick the layers.
 
 Python (GeoPandas), the DXCC entity for a point:
