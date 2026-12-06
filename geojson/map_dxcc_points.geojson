@@ -2,12 +2,12 @@
 "type": "FeatureCollection",
 "xy_coordinate_resolution": 1e-06,
 "features": [
-{"type":"Feature","properties":{"DXCC":43,"prefix":"KP5","name":"Desecheo I."},"geometry":{"type":"Point","coordinates":[-67.88,18.08]}},
-{"type":"Feature","properties":{"DXCC":117,"prefix":"4U1I","name":"ITU HQ"},"geometry":{"type":"Point","coordinates":[6.05,46.17]}},
-{"type":"Feature","properties":{"DXCC":167,"prefix":"OJ0","name":"Market Reef"},"geometry":{"type":"Point","coordinates":[19.0,60.0]}},
-{"type":"Feature","properties":{"DXCC":171,"prefix":"VK9M","name":"Mellish Reef"},"geometry":{"type":"Point","coordinates":[155.85,-17.4]}},
-{"type":"Feature","properties":{"DXCC":246,"prefix":"1A","name":"Sovereign Military Order of Malta"},"geometry":{"type":"Point","coordinates":[12.43,41.9]}},
-{"type":"Feature","properties":{"DXCC":289,"prefix":"4U1U","name":"United Nations HQ"},"geometry":{"type":"Point","coordinates":[-73.97,40.75]}},
-{"type":"Feature","properties":{"DXCC":505,"prefix":"BV9P","name":"Pratas I."},"geometry":{"type":"Point","coordinates":[116.7,20.7]}}
+{"type":"Feature","properties":{"DXCC":43,"prefix":"KP5","name":"Desecheo I.","arrl_pfx":"KP5"},"geometry":{"type":"Point","coordinates":[-67.88,18.08]}},
+{"type":"Feature","properties":{"DXCC":117,"prefix":"4U1I","name":"ITU HQ","arrl_pfx":"4U_ITU"},"geometry":{"type":"Point","coordinates":[6.05,46.17]}},
+{"type":"Feature","properties":{"DXCC":167,"prefix":"OJ0","name":"Market Reef","arrl_pfx":"OJ0"},"geometry":{"type":"Point","coordinates":[19.0,60.0]}},
+{"type":"Feature","properties":{"DXCC":171,"prefix":"VK9M","name":"Mellish Reef","arrl_pfx":"VK9"},"geometry":{"type":"Point","coordinates":[155.85,-17.4]}},
+{"type":"Feature","properties":{"DXCC":246,"prefix":"1A","name":"Sovereign Military Order of Malta","arrl_pfx":"1A"},"geometry":{"type":"Point","coordinates":[12.43,41.9]}},
+{"type":"Feature","properties":{"DXCC":289,"prefix":"4U1U","name":"United Nations HQ","arrl_pfx":"4U_UN"},"geometry":{"type":"Point","coordinates":[-73.97,40.75]}},
+{"type":"Feature","properties":{"DXCC":505,"prefix":"BV9P","name":"Pratas I.","arrl_pfx":"BV9P"},"geometry":{"type":"Point","coordinates":[116.7,20.7]}}
 ]
 }

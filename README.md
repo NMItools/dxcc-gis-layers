@@ -4,7 +4,7 @@ Open GIS layers of the **ARRL DXCC entities**, **CQ zones**, **ITU zones** and *
 
 The polygons were not drawn by hand. They were generated from public sources (ARRL DXCC List, AD1C Contest Country Files, IV3TMM zone boundaries, ITU Radio Regulations and Natural Earth) with Python scripts, so every border can be traced back to its source. See [SOURCES.md](SOURCES.md).
 
-- **Release:** 2026.12 (ARRL DXCC List January 2026, AD1C CTY-3638)
+- **Release:** 2026.12.1 (ARRL DXCC List January 2026, AD1C CTY-3638)
 - **Coordinate system:** WGS 84 (EPSG:4326), longitude/latitude
 - **Base geometry:** Natural Earth 1:10 million (Admin 0 – Scale Ranks with Minor Islands)
 
@@ -12,8 +12,8 @@ The polygons were not drawn by hand. They were generated from public sources (AR
 
 | Layer | Geometry | Features | Attributes |
 | --- | --- | --- | --- |
-| `map_dxcc` | polygons | 333 | `DXCC`, `prefix`, `name` |
-| `map_dxcc_points` | points | 7 | `DXCC`, `prefix`, `name` |
+| `map_dxcc` | polygons | 333 | `DXCC`, `prefix`, `name`, `arrl_pfx` |
+| `map_dxcc_points` | points | 7 | `DXCC`, `prefix`, `name`, `arrl_pfx` |
 | `map_cq` | polygons | 40 | `cq_zone` |
 | `map_itu` | polygons | 76 | `itu_zone` |
 | `map_iaru` | polygons | 3 | `iaru_reg` |
@@ -27,6 +27,7 @@ The polygons were not drawn by hand. They were generated from public sources (AR
 | `DXCC` | DXCC entity number (the same as the ADIF `DXCC` field) |
 | `prefix` | main prefix of the entity, unique for each entity (e.g. `YU`, `VK9M`, `4U1I`) |
 | `name` | entity name as written in the ARRL DXCC List |
+| `arrl_pfx` | prefix as written in the ARRL DXCC List (e.g. `VA-VG,VO,VY`, `VK9`, `4U_ITU`); not unique, several entities can share it |
 | `cq_zone` | CQ (WAZ) zone, 1–40 |
 | `itu_zone` | ITU zone, 1–90 (only zones that contain land) |
 | `iaru_reg` | IARU region, 1–3 |

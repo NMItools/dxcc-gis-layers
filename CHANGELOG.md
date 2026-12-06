@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.1
+
+- New attribute `arrl_pfx` in `map_dxcc` and `map_dxcc_points`: the prefix exactly as written in the ARRL DXCC List.
+  `prefix` stays the unique main prefix of each entity.
+
 ## 2026.12
 
 First public release.
