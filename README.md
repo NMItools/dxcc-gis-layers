@@ -104,6 +104,8 @@ DXCC® is a registered trademark of the American Radio Relay League (ARRL). This
 
 YU4NEP, Radio Club YU1DGH "Nikola Tesla", Niš, Serbia. These layers were first made for the club's DXCC wall map.
 
+![DXCC 2026 wall map of Radio Club YU1DGH, made with these layers](images/dxcc_wall_map.png)
+
 Corrections and suggestions are welcome as GitHub issues.
 
 73!
