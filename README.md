@@ -54,7 +54,6 @@ Point coordinates are taken from AD1C cty (the entity location used by logging s
 
 - An entity that is a whole country or territory uses the Natural Earth polygon.
 - Where an entity is only part of a country (Asiatic and European Russia, Crete, the Dodecanese, Mount Athos), the polygons were cut along Natural Earth admin-1 boundaries.
-- **Republic of Kosovo (Z6)** is a separate polygon, as in the ARRL DXCC List.
 - CQ and ITU zones follow national borders where the ARRL list puts the whole entity in one zone. Entities that span several zones were cut along the IV3TMM zone lines.
 - IARU regions are assigned per entity, following the regions defined in Article 5 of the ITU Radio Regulations.
 
