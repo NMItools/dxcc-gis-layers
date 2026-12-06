@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.3
+
+- Release number, date and source versions are now written into every file: GeoPackage table `release_info`
+  and layer descriptions, GeoJSON `metadata` member, KML document description, `RELEASE.txt` in each Shapefile zip.
+  `RELEASE.json` also has the release number.
+- README: new section *Updates* (when new releases are made, how to be notified).
+
 ## 2026.12.2
 
 - New layers with the 62 **deleted DXCC entities**: `map_dxcc_deleted` (44 polygons) and

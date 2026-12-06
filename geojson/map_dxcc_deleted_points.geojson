@@ -1,5 +1,6 @@
 {
 "type": "FeatureCollection",
+"metadata": {"name": "DXCC GIS Layers", "release": "2026.12.3", "generated": "2026-12-06T22:10:32Z", "repository": "https://github.com/nmitools/dxcc-gis-layers", "license": "CC BY 4.0", "sources": {"ARRL DXCC List": "January 2026", "AD1C cty": "VER20261126", "Natural Earth": "5.1.1", "IV3TMM CQ zones": "v1.2", "IV3TMM ITU zones": "v1.1"}},
 "xy_coordinate_resolution": 1e-06,
 "features": [
 {"type":"Feature","properties":{"DXCC":2,"prefix":"","name":"Abu Ail Is.","arrl_pfx":"","cont":"AS","cq":"21","itu":"39","valid_to":"1991-03-30"},"geometry":{"type":"Point","coordinates":[42.815,14.078]}},

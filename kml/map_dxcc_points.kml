@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
-<Document id="root_doc">
+<Document id="root_doc"><description>DXCC GIS Layers 2026.12.3 (2026-12-06), https://github.com/nmitools/dxcc-gis-layers, CC BY 4.0. Sources: ARRL DXCC List January 2026; AD1C cty VER20261126; Natural Earth 5.1.1; IV3TMM CQ zones v1.2; IV3TMM ITU zones v1.1</description>
 <Schema name="map_dxcc_points" id="map_dxcc_points">
 	<SimpleField name="DXCC" type="int"></SimpleField>
 	<SimpleField name="prefix" type="string"></SimpleField>

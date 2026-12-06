@@ -1,6 +1,6 @@
 # Sources
 
-All layers in this repository are derived from the sources below. Versions are those used for release 2026.12.2.
+All layers in this repository are derived from the sources below. Versions are those used for release 2026.12.3.
 
 ## DXCC entities
 
